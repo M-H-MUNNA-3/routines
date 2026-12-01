@@ -17,7 +17,7 @@ The Quran daily, sleep for 7+ hours, eat & drink halal and the best foods availa
 - The Quran
 - Books
 - Security Research
-- Programming: Solidity, Rust, Go, Python, C/C++, Zig, ShellScript, ...
+- Programming
 
 ---
 
@@ -39,8 +39,7 @@ The Quran daily, sleep for 7+ hours, eat & drink halal and the best foods availa
 
  - Rust
  - Solidity
- - C++
- - Python
+
 
 ## Book reading: 7 PM
 
