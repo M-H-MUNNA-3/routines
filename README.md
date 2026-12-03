@@ -24,10 +24,10 @@ The Quran daily, sleep for 7+ hours, eat & drink halal and the best foods availa
 # Practical Routine
 
 ## Time Allocation
-|    Sphere     | Period        | Duration |
-| :-----------: | ------------- | :------: |
-| Code analysis | Fazar → Zuhar | 8 hours  |
-|  Programming  | Zuhar → Esha  | 8 hours  |
+|      Sphere       | Duration | Session |
+| :---------------: | :------: | ------- |
+|      Coding       | 3 hours  | Morning |
+| Security Research | 10 hours | Day     |
 
 
 ## Code analysis / Research : 
@@ -35,6 +35,7 @@ The Quran daily, sleep for 7+ hours, eat & drink halal and the best foods availa
 - Security research 
 - Bug analysis 
 - Report analysis
+
 ## Programming / Optimising :
 
  - Rust
