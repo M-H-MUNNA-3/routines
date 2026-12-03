@@ -26,7 +26,7 @@ The Quran daily, sleep for 7+ hours, eat & drink halal and the best foods availa
 ## Time Allocation
 |      Sphere       | Duration | Session |
 | :---------------: | :------: | ------- |
-|      Coding       | 3 hours  | Morning |
+|    Programming    | 3 hours  | Morning |
 | Security Research | 10 hours | Day     |
 
 
