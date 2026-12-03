@@ -12,10 +12,11 @@
 
 ## Core Philosophy
 The Quran daily, sleep for 7+ hours, eat & drink halal and the best foods available, exercise regularly, keep yourself clean and pure, and most importantly: Study and work with :
-	- complete commitment.
-	- full dedication.
-	- unwavering discipline.
-	- wholehear
+
+- complete commitment.
+- full dedication.
+- unwavering discipline.
+- whole heart
 
 
 ## Elite Education Commitment
