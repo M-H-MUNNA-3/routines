@@ -30,26 +30,26 @@ The Quran daily, sleep for 7+ hours, eat & drink halal and the best foods availa
 # Practical Routine
 
 ## Time Allocation
-|      Sphere       | Duration | Session |
-| :---------------: | :------: | ------- |
-|    Programming    | 3 hours  | Morning |
-| Security Research | 10 hours | Day     |
+|   Sphere    | Duration | Session |
+| :---------: | :------: | ------- |
+| Programming | 2 hours  | Morning |
+|  Research   | 10 hours | Day     |
 
 
-## Code analysis / Research : 
+## Research and Development : 
 
 - Security research 
 - Bug analysis 
 - Report analysis
 
-## Programming / Optimising :
+## Programming / learning / Optimising :
 
- - Rust
- - Solidity
+ - Rustlike
 
-
-## Book reading: 7 PM
-
+#### End of Day
+- Evaluation of the day.
+- Planning / scheduling for next day. 
+## Fun time / Book reading. 
 
 
 ----
