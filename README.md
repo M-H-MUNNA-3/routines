@@ -48,14 +48,16 @@ The Quran daily, sleep for 7+ hours, eat & drink halal and the best foods availa
 
 ---
 ## End of Day
+
 - Evaluation of the day.
 - Planning / scheduling for next day. 
 
 ---
-## Fun time 
-- A evening walk 
-- Book reading
+## Fun time (Screen-free time)
+
+- Evening walks 
+- Reading
+- Listening
 - Cooking
 
 ---
-
