@@ -39,7 +39,7 @@ The Quran daily, sleep for 7+ hours, eat & drink halal and the best foods availa
 
 - Security research.
 - Bug / report analysis.
-- Developing.
+- Development.
 
 ---
 ## Programming / Optimising :
